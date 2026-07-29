@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi 👋, I'm Pratiksha Damahe
 
-<!--
-**pratiksha-damahe/pratiksha-damahe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer | Angular | React | JavaScript | TypeScript
 
-Here are some ideas to get you started:
+I am a Frontend Developer with 4+ years of experience building responsive and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tech Stack
+
+- Angular
+- React
+- JavaScript
+- TypeScript
+- HTML5
+- CSS3
+- Bootstrap
+- REST APIs
+- Git
+- GitHub
+
+## 🚀 Currently
+
+- Open to Frontend Developer opportunities
+- Learning React and improving problem-solving skills
+
+## 📫 Contact
+
+Email: pratikshadamahe97@gmail.com 
+
+LinkedIn: 
+http://www.linkedin.com/in/pratiksha-damahe-b0975b267
+
+
+GitHub: https://github.com/pratiksha-damahe
