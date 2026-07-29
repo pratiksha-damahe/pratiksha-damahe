@@ -16,6 +16,7 @@ I am a Frontend Developer with 4+ years of experience building responsive and us
 - REST APIs
 - Git
 - GitHub
+- Node.js
 
 ## 🚀 Currently
 
